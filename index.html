@@ -11,7 +11,8 @@
   <meta name="author" content="Gabriel Torres Gamez" />
   <meta name="description"
     content="Gabriel Torres Gamez, data scientist and software engineer in Zürich. His work, education and projects, as a small desktop you can click through." />
-  <meta name="theme-color" content="#241c19" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8faf6" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#17211e" />
   <link rel="canonical" href="https://torres.swiss/" />
   <meta property="og:title" content="Gabriel Torres Gamez · TORRES OS" />
   <meta property="og:type" content="website" />
@@ -20,27 +21,27 @@
     content="Data scientist and software engineer in Zürich. Work, education and projects, as a small desktop you can click through." />
   <meta property="og:image" content="https://torres.swiss/src/assets/me.jpg" />
   <link rel="icon" href="src/assets/favicon.svg" type="image/svg+xml" />
-  <link rel="preload" href="src/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2"
+  <link rel="preload" href="src/assets/fonts/b612-latin-400-normal.woff2" as="font" type="font/woff2"
     crossorigin />
-  <link rel="stylesheet" href="src/css/styles.css" />
   <script src="src/js/mode.js"></script>
+  <link rel="stylesheet" href="src/css/foundation.css" />
+  <link rel="stylesheet" href="src/css/tokens.css" />
+  <link rel="stylesheet" href="src/css/styles.css" />
   <script src="src/js/os.js" defer></script>
 </head>
 
-<body>
+<body class="lab-desktop">
   <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
     <symbol id="i-doc" viewBox="0 0 40 40">
-      <path d="M9 4h15l8 8v24H9z" fill="#241c19" stroke="#fffefb" stroke-width="1.5" stroke-linejoin="round" />
-      <path d="M24 4v8h8M14 20h12M14 25h12M14 30h7" fill="none" stroke="#fffefb" stroke-width="1.5"
-        stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M10 6h14l6 6v22H10z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+      <path d="M24 6v6h6M15 19h10M15 24h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
     </symbol>
     <symbol id="i-folder" viewBox="0 0 40 40">
-      <path d="M4 9h11l4 4h17v21H4z" fill="#241c19" stroke="#fffefb" stroke-width="1.5" stroke-linejoin="round" />
-      <path d="M4 17h32" fill="none" stroke="#fffefb" stroke-width="1.5" />
+      <path d="M6 11h11l3 4h14v18H6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
     </symbol>
     <symbol id="i-term" viewBox="0 0 40 40">
-      <rect x="4" y="7" width="32" height="26" rx="3" fill="#120c0a" stroke="#fffefb" stroke-width="1.5" />
-      <path d="M11 16l5 4-5 4M20 25h8" fill="none" stroke="#ff4f00" stroke-width="1.5" stroke-linecap="round"
+      <rect x="5" y="8" width="30" height="24" rx="2" fill="#0b110f" stroke="currentColor" stroke-width="1.6" />
+      <path d="M12 16l5 4-5 4M20 25h8" fill="none" stroke="#2fd1a3" stroke-width="1.8" stroke-linecap="round"
         stroke-linejoin="round" />
     </symbol>
     <symbol id="i-max" viewBox="0 0 12 12">
@@ -72,7 +73,7 @@
   </div>
 
   <header class="bar">
-    <span class="brand">TORRES OS</span>
+    <span class="brand">[TORRES_OS<span class="dot">.</span>]</span>
     <nav class="bar-links" aria-label="Contact">
       <a href="https://www.linkedin.com/in/gabrieltorresgamez/">LinkedIn</a>
       <a href="https://github.com/gabrieltorresgamez">GitHub</a>
@@ -82,7 +83,7 @@
   </header>
 
   <main class="desk" id="desk">
-    <div class="hero">
+    <div class="intro">
       <h1>Gabriel Torres Gamez</h1>
       <p>Data scientist and software engineer in Zürich.</p>
     </div>
@@ -108,8 +109,8 @@
         </svg><span>terminal</span></a>
     </nav>
 
-    <section class="win" id="about" aria-labelledby="about-h" tabindex="-1">
-      <header class="win-bar">
+    <section class="win lab-window" id="about" aria-labelledby="about-h" tabindex="-1">
+      <header class="win-bar lab-window__bar">
         <span class="win-name">about.md</span>
         <button class="win-btn win-max" type="button" aria-label="Maximise about.md"><svg width="12" height="12" aria-hidden="true">
             <use href="#i-max" />
@@ -136,8 +137,8 @@
       </div>
     </section>
 
-    <section class="win" id="work" aria-labelledby="work-h" tabindex="-1">
-      <header class="win-bar">
+    <section class="win lab-window" id="work" aria-labelledby="work-h" tabindex="-1">
+      <header class="win-bar lab-window__bar">
         <span class="win-name">work.md</span>
         <button class="win-btn win-max" type="button" aria-label="Maximise work.md"><svg width="12" height="12" aria-hidden="true">
             <use href="#i-max" />
@@ -244,8 +245,8 @@
       </div>
     </section>
 
-    <section class="win" id="education" aria-labelledby="education-h" tabindex="-1">
-      <header class="win-bar">
+    <section class="win lab-window" id="education" aria-labelledby="education-h" tabindex="-1">
+      <header class="win-bar lab-window__bar">
         <span class="win-name">education.md</span>
         <button class="win-btn win-max" type="button" aria-label="Maximise education.md"><svg width="12" height="12" aria-hidden="true">
             <use href="#i-max" />
@@ -281,8 +282,8 @@
       </div>
     </section>
 
-    <section class="win" id="projects" aria-labelledby="projects-h" tabindex="-1">
-      <header class="win-bar">
+    <section class="win lab-window" id="projects" aria-labelledby="projects-h" tabindex="-1">
+      <header class="win-bar lab-window__bar">
         <span class="win-name">projects</span>
         <button class="win-btn win-max" type="button" aria-label="Maximise projects"><svg width="12" height="12" aria-hidden="true">
             <use href="#i-max" />
@@ -318,8 +319,8 @@
       </div>
     </section>
 
-    <section class="win" id="certificates" aria-labelledby="certificates-h" tabindex="-1">
-      <header class="win-bar">
+    <section class="win lab-window" id="certificates" aria-labelledby="certificates-h" tabindex="-1">
+      <header class="win-bar lab-window__bar">
         <span class="win-name">certificates.md</span>
         <button class="win-btn win-max" type="button" aria-label="Maximise certificates.md"><svg width="12" height="12" aria-hidden="true">
             <use href="#i-max" />
@@ -343,8 +344,8 @@
       </div>
     </section>
 
-    <section class="win term needs-js" id="terminal" aria-labelledby="terminal-h" tabindex="-1">
-      <header class="win-bar">
+    <section class="win lab-window term needs-js" id="terminal" aria-labelledby="terminal-h" tabindex="-1">
+      <header class="win-bar lab-window__bar">
         <span class="win-name">terminal</span>
         <button class="win-btn win-max" type="button" aria-label="Maximise terminal"><svg width="12" height="12" aria-hidden="true">
             <use href="#i-max" />

@@ -10,17 +10,21 @@
   <title>Privacy notice · TORRES OS</title>
   <meta name="description"
     content="What personal data torres.swiss processes when you visit it, why, and what your rights are." />
-  <meta name="theme-color" content="#241c19" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8faf6" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#17211e" />
   <link rel="canonical" href="https://torres.swiss/privacy/" />
   <link rel="icon" href="../src/assets/favicon.svg" type="image/svg+xml" />
-  <link rel="preload" href="../src/assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font"
-    type="font/woff2" crossorigin />
+  <link rel="preload" href="../src/assets/fonts/b612-latin-400-normal.woff2" as="font" type="font/woff2"
+    crossorigin />
+  <script src="../src/js/mode.js" data-theme-only></script>
+  <link rel="stylesheet" href="../src/css/foundation.css" />
+  <link rel="stylesheet" href="../src/css/tokens.css" />
   <link rel="stylesheet" href="../src/css/styles.css" />
 </head>
 
-<body>
+<body class="lab-desktop">
   <header class="bar">
-    <a class="brand" href="../">TORRES OS</a>
+    <a class="brand" href="../">[TORRES_OS<span class="dot">.</span>]</a>
     <nav class="bar-links" aria-label="Contact">
       <a href="https://www.linkedin.com/in/gabrieltorresgamez/">LinkedIn</a>
       <a href="https://github.com/gabrieltorresgamez">GitHub</a>
@@ -29,8 +33,8 @@
   </header>
 
   <main class="desk">
-    <article class="win" aria-labelledby="privacy-h">
-      <header class="win-bar">
+    <article class="win lab-window" aria-labelledby="privacy-h">
+      <header class="win-bar lab-window__bar">
         <span class="win-name">privacy.md</span>
       </header>
       <div class="win-body prose">
