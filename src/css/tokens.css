@@ -1,0 +1,196 @@
+/* TORRES. — Lab Instrument
+   Post-Brauncore technical workstation (torres.swiss / TORRES OS).
+   Load foundation/foundation.css before this file. */
+
+:root, [data-theme="light"] {
+  --accent: #0b6e55;
+  --on-accent: #f8faf6;
+  --link: #0b6e55;
+  --ink: #141a17;
+  --ink-muted: #4f5c55;
+  --canvas: #ecefe9;
+  --canvas-soft: #f8faf6;
+  --surface-raised: #f8faf6;
+  --hairline: #c0cac3;
+  --border: #687870;
+  --selection: #c9efe3;
+  --chart-2: #355898;
+  --danger: #f8dedc;
+  --danger-line: #b0241d;
+  --caution: #f5e9be;
+  --caution-line: #7a5e00;
+  --backdrop: rgb(20 26 23 / 0.58);
+  --elevation-2: 0 6px 16px -8px rgb(20 26 23 / 0.28);
+  --elevation-3: 0 20px 38px -12px rgb(20 26 23 / 0.38);
+}
+
+[data-theme="dark"] {
+  --accent: #2fd1a3;
+  --on-accent: #081511;
+  --link: #2fd1a3;
+  --ink: #edf2ee;
+  --ink-muted: #9fb0a7;
+  --canvas: #0f1513;
+  --canvas-soft: #17211e;
+  --surface-raised: var(--canvas-soft);
+  --hairline: #293832;
+  --border: #657d73;
+  --selection: #134a3b;
+  --chart-2: #7caaf0;
+  --danger: #471e1e;
+  --danger-line: #f28880;
+  --caution: #342c12;
+  --caution-line: #dfbe54;
+  --backdrop: rgb(0 0 0 / 0.72);
+  --elevation-2: 0 6px 16px -8px rgb(0 0 0 / 0.65);
+  --elevation-3: 0 20px 38px -12px rgb(0 0 0 / 0.85);
+}
+
+[data-theme="hc-light"] {
+  --accent: #064f3d;
+  --on-accent: #ffffff;
+  --link: #064f3d;
+  --ink: #0a0e0c;
+  --ink-muted: #35423c;
+  --canvas: #f4f7f2;
+  --canvas-soft: #ffffff;
+  --surface-raised: #ffffff;
+  --hairline: #5c6b63;
+  --border: #35423c;
+  --selection: #c9efe3;
+  --chart-2: #1f3e78;
+  --danger: #f8dedc;
+  --danger-line: #801510;
+  --caution: #f5e9be;
+  --caution-line: #523e00;
+  --backdrop: rgb(10 14 12 / 0.65);
+  --elevation-2: 0 6px 16px -8px rgb(10 14 12 / 0.35);
+  --elevation-3: 0 20px 38px -12px rgb(10 14 12 / 0.45);
+}
+
+[data-theme="hc-dark"] {
+  --accent: #69f0c8;
+  --on-accent: #080c0b;
+  --link: #69f0c8;
+  --ink: #ffffff;
+  --ink-muted: #c2d1c9;
+  --canvas: #080c0b;
+  --canvas-soft: #111816;
+  --surface-raised: var(--canvas-soft);
+  --hairline: #6e857b;
+  --border: #9eb5ab;
+  --selection: #134a3b;
+  --chart-2: #a1c4ff;
+  --danger: #3b1313;
+  --danger-line: #ffaea8;
+  --caution: #29200a;
+  --caution-line: #f2cf68;
+  --backdrop: rgb(0 0 0 / 0.78);
+  --elevation-2: 0 6px 16px -8px rgb(0 0 0 / 0.7);
+  --elevation-3: 0 20px 38px -12px rgb(0 0 0 / 0.9);
+}
+
+:root {
+  /* Terminal tokens (always dark, WCAG AAA) */
+  --terminal-ground: #0b110f;
+  --terminal-bar: #131c19;
+  --terminal-rule: #263831;
+  --terminal-amber: #eec46c;
+  --terminal-green: #52dfa9;
+  --terminal-blue: #7eb8f0;
+
+  /* Machined radii */
+  --radius: 4px;
+  --radius-sm: 3px;
+
+  /* Airbus cockpit superfamily */
+  --font-display: 'B612', system-ui, sans-serif;
+  --font-sans: 'B612', system-ui, sans-serif;
+  --font-mono: 'B612 Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+/* Workstation structural signatures */
+.lab-desktop {
+  background-color: var(--canvas);
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--hairline) 38%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--hairline) 38%, transparent) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.lab-window {
+  background: var(--surface-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius);
+  box-shadow: var(--elevation-2);
+  overflow: hidden;
+}
+
+.lab-window.is-front {
+  border-color: var(--border);
+  box-shadow: var(--elevation-3);
+}
+
+.lab-window__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 2.125rem;
+  padding-inline: var(--space-3);
+  border-bottom: 1px solid var(--hairline);
+  font: 400 0.75rem/1 var(--font-mono);
+  color: var(--ink-muted);
+}
+
+.lab-window.is-front .lab-window__bar {
+  color: var(--ink);
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    color-mix(in srgb, var(--border) 34%, transparent) 3px,
+    color-mix(in srgb, var(--border) 34%, transparent) 4px
+  );
+}
+
+.lab-window.is-front .lab-window__bar > * {
+  background: var(--surface-raised);
+  padding: 2px 6px;
+}
+
+/* Self-hosted SIL OFL 1.1 fonts */
+@font-face {
+  font-family: 'B612';
+  src: url('../assets/fonts/b612-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'B612';
+  src: url('../assets/fonts/b612-latin-400-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'B612';
+  src: url('../assets/fonts/b612-latin-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'B612 Mono';
+  src: url('../assets/fonts/b612-mono-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'B612 Mono';
+  src: url('../assets/fonts/b612-mono-latin-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

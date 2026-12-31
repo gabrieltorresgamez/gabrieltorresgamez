@@ -13,7 +13,7 @@
   // ---- Windows ----
   function front(win) {
     wins.forEach(function (w) {
-      w.classList.toggle('front', w === win);
+      w.classList.toggle('is-front', w === win);
       // The front window's icon is "current"; other open windows keep a quieter open mark.
       var icon = iconFor(w);
       if (icon) w === win ? icon.setAttribute('aria-current', 'true') : icon.removeAttribute('aria-current');
@@ -46,7 +46,7 @@
 
   function close(win, instant) {
     win.classList.toggle('instant', !!instant);
-    win.classList.remove('open', 'front');
+    win.classList.remove('open', 'is-front');
     win.setMax(false);
     var icon = iconFor(win);
     if (icon) {
